@@ -4,9 +4,9 @@
   "description": "WorkDNA - Skill Constellation Tracker",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
-    "start-react": "vite",
+    "start": "vite",
+    "dev": "vite",
+    "dev-old": "nodemon server.js",
     "build": "vite build",
     "preview": "vite preview"
   },
